@@ -1,0 +1,28 @@
+====================================================
+        7 DE ORO - JUEGO DESCARGABLE (PC Y CELULAR)
+====================================================
+
+1. COMO JUGAR E INSTALAR EN PC (Windows / Mac / Linux):
+----------------------------------------------------
+- Opcion rapida (Sin internet ni servidor):
+  * En Windows: Hace doble clic en "Jugar_7_de_Oro_PC.bat". Se abrira como una ventana de aplicacion nativa sin barra de navegador.
+  * En Mac: Hace doble clic en "Jugar_7_de_Oro_Mac.command" (si pide permiso, clic derecho -> Abrir).
+
+- Opcion instalable como App en el escritorio/inicio:
+  * Subi esta carpeta a cualquier hosting gratuito (GitHub Pages, Netlify, Vercel) o abri la carpeta con un servidor local (ej. Live Server o "python3 -m http.server 8080").
+  * Entra desde Chrome o Edge y hace clic en el boton azul "Instalar / Descargar App" dentro del juego.
+
+2. COMO INSTALAR EN CELULAR (Android y iPhone):
+----------------------------------------------------
+* El juego detecta automaticamente el celular, activa los controles tactiles y bloquea/fuerza la pantalla en HORIZONTAL (Landscape).
+
+- En Android (Chrome):
+  1. Abri la URL donde alojes el juego (o abri index.html).
+  2. Toca el boton "Instalar / Descargar App" o el menu de 3 puntos (⋮) -> "Instalar aplicacion".
+  3. Se instalara un icono en tu celular y abrira a pantalla completa en horizontal.
+
+- En iPhone / iPad (Safari):
+  1. Abri el juego en Safari.
+  2. Toca el boton Compartir (cuadrado con flecha hacia arriba).
+  3. Elegi "Agregar a inicio".
+  4. Al abrirlo desde el icono, funcionara como App nativa en modo horizontal.
